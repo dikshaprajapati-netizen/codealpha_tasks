@@ -1,1 +1,140 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCORA | Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">C</div>
+                <div>
+                    <h1>CALCORA</h1>
+                    <p>SMART CALCULATOR</p>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <span class="status">● SCIENTIFIC MODE</span>
+                <button id="themeToggle" class="theme-btn" title="Toggle theme">☼</button>
+            </div>
+        </header>
+
+        <main class="main-layout">
+
+            <section class="calculator">
+
+                <div class="calculator-heading">
+                    <div>
+                        <h2>Calculator</h2>
+                        <p>Perform calculations with precision.</p>
+                    </div>
+                    <span class="version">PRO</span>
+                </div>
+
+                <div class="display">
+                    <div id="expression" class="expression">0</div>
+                    <div id="result" class="result">0</div>
+                    <div class="display-footer">
+                        <span>RESULT</span>
+                        <button id="copyBtn">Copy ↗</button>
+                    </div>
+                </div>
+
+                <div class="keypad">
+
+                    <button class="key function" data-value="sin(">sin</button>
+                    <button class="key function" data-value="cos(">cos</button>
+                    <button class="key function" data-value="tan(">tan</button>
+                    <button class="key function" data-value="log(">log</button>
+                    <button class="key function" data-value="ln(">ln</button>
+
+                    <button class="key function" data-value="sqrt(">√</button>
+                    <button class="key function" data-value="^2">x²</button>
+                    <button class="key function" data-value="^">xʸ</button>
+                    <button class="key function" data-value="(">(</button>
+                    <button class="key function" data-value=")">)</button>
+
+                    <button class="key utility" data-action="clear">AC</button>
+                    <button class="key utility" data-action="delete">DEL</button>
+                    <button class="key function" data-value="%">%</button>
+                    <button class="key operator" data-value="÷">÷</button>
+                    <button class="key function" data-value="π">π</button>
+
+                    <button class="key number" data-value="7">7</button>
+                    <button class="key number" data-value="8">8</button>
+                    <button class="key number" data-value="9">9</button>
+                    <button class="key operator" data-value="×">×</button>
+                    <button class="key function" data-value="e">e</button>
+
+                    <button class="key number" data-value="4">4</button>
+                    <button class="key number" data-value="5">5</button>
+                    <button class="key number" data-value="6">6</button>
+                    <button class="key operator" data-value="−">−</button>
+                    <button class="key function" data-value="!">n!</button>
+
+                    <button class="key number" data-value="1">1</button>
+                    <button class="key number" data-value="2">2</button>
+                    <button class="key number" data-value="3">3</button>
+                    <button class="key operator" data-value="+">+</button>
+                    <button class="key function" data-value="Ans">Ans</button>
+
+                    <button class="key function" data-action="sign">+/−</button>
+                    <button class="key number" data-value="0">0</button>
+                    <button class="key number" data-value=".">.</button>
+                    <button class="key equals" data-action="calculate">=</button>
+                </div>
+
+                <div class="calculator-footer">
+                    <span>DEG</span>
+                    <span>Designed for precision</span>
+                    <span>CALCORA v1.0</span>
+                </div>
+
+            </section>
+
+            <aside class="history-panel">
+
+                <div class="history-heading">
+                    <div>
+                        <h2>History</h2>
+                        <p>Your recent calculations</p>
+                    </div>
+                    <button id="clearHistory">Clear</button>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    <div class="empty-history">
+                        <span>◷</span>
+                        <p>No calculations yet</p>
+                        <small>Your history will appear here.</small>
+                    </div>
+                </div>
+
+                <div class="history-footer">
+                    <span>CALCULATION LOG</span>
+                    <span>● LIVE</span>
+                </div>
+
+            </aside>
+
+        </main>
+
+        <footer class="page-footer">
+            <p>© 2026 CALCORA. Built with precision.</p>
+            <p>HTML · CSS · JAVASCRIPT</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
